@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Open-source Google Apps Script for AI-assisted receipt and invoice extraction, Google Sheets integration, and archival work-order PDFs.">
+  <title>Generator-Werkbon-GAS | Receipt extraction and work orders</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">Generator-Werkbon-GAS</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="https://github.com/DorianGray-web/Generator-Werkbon-GAS">GitHub</a></li>
+          <li><a href="https://github.com/DorianGray-web/Generator-Werkbon-GAS/releases">Releases</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap" tabindex="-1">
+    <section class="hero" aria-labelledby="project-title">
+      <div>
+        <p class="eyebrow">Google Workspace automation</p>
+        <h1 id="project-title">Generator-Werkbon-GAS</h1>
+        <p class="lead">AI-assisted receipt recognition and automated PDF work-order generation with Google Apps Script.</p>
+        <ul class="badges" aria-label="Release and license">
+          <li>Stable release v1.10.1</li>
+          <li>MIT open source</li>
+        </ul>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/DorianGray-web/Generator-Werkbon-GAS">View on GitHub</a>
+          <a class="button" href="https://github.com/DorianGray-web/Generator-Werkbon-GAS/releases/tag/v1.10.1">View stable release</a>
+        </div>
+      </div>
+      <img class="hero-logo" src="assets/logo.png" width="627" height="627" alt="Generator-Werkbon-GAS logo showing a receipt, scan marks, and an automation gear">
+    </section>
+
+    <section class="band" aria-labelledby="overview-title">
+      <div class="reading">
+        <h2 id="overview-title">Overview</h2>
+        <p>Generator-Werkbon-GAS is a modular application for preparing maintenance work orders (Werkbonnen). It runs in a spreadsheet-bound Apps Script project and uses Google Workspace and the OpenAI API to turn receipt and invoice evidence into material rows and work-order PDFs.</p>
+      </div>
+    </section>
+
+    <section id="features" class="band" aria-labelledby="features-title">
+      <h2 id="features-title">What v1.10.1 supports</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Document and material extraction</h3>
+          <p>Process receipt images and PDF invoices. Extract descriptions, quantities, and prices, and reconstruct supported material descriptions that span multiple lines.</p>
+        </article>
+        <article class="card">
+          <h3>Financial evidence</h3>
+          <p>Handle fees, shipping, VAT and receipt totals. The validation path checks whether the extracted evidence can support the result.</p>
+        </article>
+        <article class="card">
+          <h3>Work orders and archival PDFs</h3>
+          <p>Write material rows to Google Sheets and populate a Google Docs work-order template. The released archival workflow can place the work order first and append supported recognized receipt evidence.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="workflow-title">
+      <h2 id="workflow-title">From source documents to PDF</h2>
+      <p class="muted">Conceptual workflow for a work order with receipt evidence.</p>
+      <ol class="workflow">
+        <li>Source documents</li>
+        <li>OpenAI extraction</li>
+        <li>Validation and normalization</li>
+        <li>Google Sheets</li>
+        <li>Werkbon generation</li>
+        <li>PDF package</li>
+      </ol>
+    </section>
+
+    <div class="band split">
+      <section aria-labelledby="setup-title">
+        <h2 id="setup-title">Getting started</h2>
+        <p>You need Google Workspace with Apps Script, access to Drive, Sheets and Docs, a configured Spreadsheet and Docs template, and your own OpenAI API key. The operator must have permission to access the selected files and folders.</p>
+        <ul class="link-list">
+          <li><a href="https://github.com/DorianGray-web/Generator-Werkbon-GAS/blob/v1.10.1/README.md#-installation">Installation instructions</a></li>
+          <li><a href="https://github.com/DorianGray-web/Generator-Werkbon-GAS/blob/v1.10.1/docs/ADR-001-bound-spreadsheet-runtime.md">Spreadsheet-bound runtime ADR</a></li>
+        </ul>
+      </section>
+      <section aria-labelledby="oss-title">
+        <h2 id="oss-title">Open source</h2>
+        <p>The software is available under the MIT license. The repository has contribution and security reporting guidance.</p>
+        <ul class="link-list">
+          <li><a href="https://github.com/DorianGray-web/Generator-Werkbon-GAS/blob/v1.10.1/LICENSE">MIT license</a></li>
+          <li><a href="https://github.com/DorianGray-web/Generator-Werkbon-GAS/blob/v1.10.1/CONTRIBUTING.md">Contributing</a></li>
+          <li><a href="https://github.com/DorianGray-web/Generator-Werkbon-GAS/blob/main/SECURITY.md">Security reporting</a></li>
+          <li><a href="https://github.com/DorianGray-web/Generator-Werkbon-GAS/issues">GitHub Issues</a></li>
+          <li><a href="https://github.com/DorianGray-web/Generator-Werkbon-GAS/releases">Release history</a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Generator-Werkbon-GAS <span aria-hidden="true">·</span> <a href="https://github.com/DorianGray-web/Generator-Werkbon-GAS/blob/v1.10.1/LICENSE">MIT license</a></p>
+      <nav aria-label="Footer navigation">
+        <ul class="nav-list">
+          <li><a href="https://github.com/DorianGray-web/Generator-Werkbon-GAS">GitHub</a></li>
+          <li><a href="https://github.com/DorianGray-web/Generator-Werkbon-GAS/releases/tag/v1.10.1">v1.10.1</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -4,10 +4,10 @@
 
 This project is currently maintained as an open-source portfolio and automation project.
 
-| Version | Supported |
-|---------|-----------|
-| 1.10.0   | ✅ Yes |
-| < 1.10.0 | ❌ No |
+| Version  | Supported |
+| -------- | --------- |
+| 1.10.1   | ✅ Yes     |
+| < 1.10.1 | ❌ No      |
 
 ---
 
@@ -17,6 +17,8 @@ If you discover a security issue, please do **not** open a public GitHub issue.
 
 Instead, contact the maintainer privately:
 
+**Security contact:** [doriangr.github@outlook.com](mailto:doriangr.github@outlook.com)
+
 **GitHub:** [DorianGray-web](https://github.com/DorianGray-web)
 
 Please include:
@@ -25,6 +27,10 @@ Please include:
 - Steps to reproduce it
 - Possible impact
 - Suggested fix, if available
+
+Use anonymized diagnostic information wherever possible.
+
+Do not include API keys, access tokens, credentials, original receipts, invoices, or unredacted logs in vulnerability reports.
 
 ---
 
@@ -99,6 +105,18 @@ Before sending receipt or invoice images or PDF documents to the OpenAI API, mak
 - The data is relevant to the workflow
 - No unnecessary personal information is included
 - Test examples are anonymized before publication
+
+---
+
+## Demonstration Asset Safety
+
+Public screenshots and sample documents must be reviewed before publication.
+
+Sensitive information must be permanently removed from the published asset, not merely covered by removable annotations, overlays, or hidden layers.
+
+Redacted PDF documents should be inspected for recoverable original content, annotations, attachments, embedded files, and sensitive metadata before publication.
+
+Only reviewed demonstration assets should be included in the public repository or project website.
 
 ---
 
